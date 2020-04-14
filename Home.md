@@ -11,4 +11,4 @@ In 2019, Tom Bernhard assumed the task of compiling road running records.
 
 For each distance, the time, in minutes, are plotted on the vertical axis with the ages on the horizontal axis. Then a curve is plotted on the same graph as the records, adjusting so that the curve was always below or right on each record.
 
-Here is an example for the [5 km men](http://runscore.com/public_html/Alan/AgeGrade_files/image001.jpg).
+Here is an example for the [5 km men](https://runscore.com/Alan/AgeGrade_files/image001.jpg).
