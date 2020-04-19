@@ -42,3 +42,5 @@ See figure below. Notice that there are 12 parameters: _a, b, c, d, e, f, A, B, 
 These ten parameters can be adjusted to fit the single age records. The factor (f) in the age-graded tables is always a number equal to or less than one. When doing age-grading, a person's time is multiplied by the factor f to obtain a time that this person should be able to run as an open athlete.
 
 Below is a graph of the above expression along with its inverse. Note that the linear sections are linear only in the age-factor. When the inverse is plotted and what is proportional to time, the curve is always concave upwards as shown in the figure.
+
+[Age-factor](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/images/age-factor.jpg)
