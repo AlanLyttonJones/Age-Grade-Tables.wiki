@@ -1,8 +1,6 @@
 Welcome to the Age-Grade-Tables wiki!
 Since 2004, the Age-Grade-Tables have been constructed by Alan Jones with lots of help from others. 
 
-For road races: [2015 Male Road](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/MaleRoadStd2015.xlsx) , [2015 Female Road](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/FemaleRoadStd2015.xlsx) 
-
 # Developing Standards for Road Races
 ## Data sources
 For the tables up through 2015, data from the Association of Road Racing Statisticians (ARRS) was used. The AARS was created by Ken Young and maintained by him until his unfortunate death in early 2018.
