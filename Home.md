@@ -18,7 +18,7 @@ In 2019, Tom Bernhard assumed the task of compiling road running records.
 
 For each distance, the single-age bests, in minutes, are plotted on the vertical axis with the ages on the horizontal axis. Then a curve is plotted on the same graph as the records, adjusting so that the curve is always below or on each record.
 
-Here is an example for the [5 km men](https://runscore.com/Alan/AgeGrade_files/image001.jpg).
+Here is an example for the [5 km men](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/2025%20Files/5kmMale.jpg).
 
 ## Procedure for developing standards
 In 2002 Alan Jones set out to see if he could create tables that would treat youth runners' times more fairly. To be fair to the WAVA tables, when the youth tables were added in 1994, it was stated that they did not have as much data as they had for the masters and veteran age-groups and that the factors were to be considered only a first attempt. 
