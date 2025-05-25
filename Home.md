@@ -41,4 +41,4 @@ These ten parameters can be adjusted to fit the single age records. The factor (
 
 Below is a graph of the above expression along with its inverse. Note that the linear sections are linear only in the age-factor. When the inverse is plotted and what is proportional to time, the curve is always concave upwards as shown in the figure.
 
-[Age-factor](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/images/age-factor.jpg)
+[Age-factor](https://github.com/AlanLyttonJones/Age-Grade-Tables/blob/master/2025%20Files/age-factor.jpg)
